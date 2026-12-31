@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Orbit Sling</string>
+    <string name="game_title_en">ORBIT SLING</string>
+    <string name="game_title_zh">星海跃迁</string>
+    <string name="menu_tip">轻点发射 · 长按慢动作瞄准</string>
+    <string name="menu_start_button">开始跃迁</string>
+    <string name="menu_best_format">最高纪录 %1$d</string>
+
+    <string name="hud_best_label">BEST</string>
+    <string name="hud_combo_format">COMBO x%1$d</string>
+    <string name="hud_fever_combo_format">FEVER x%1$d</string>
+    <string name="hud_bullet_time_label">SLOW-MO</string>
+    <string name="cd_mute_sound">静音</string>
+    <string name="cd_unmute_sound">开启音效</string>
+    <string name="cd_pause_game">暂停游戏</string>
+    <string name="cd_resume_game">继续游戏</string>
+
+    <string name="pause_title">已暂停</string>
+    <string name="pause_subtitle">引力场已冻结，随时恢复航行</string>
+    <string name="pause_resume_button">继续跃迁</string>
+    <string name="pause_restart_button">重新开始</string>
+    <string name="pause_menu_button">返回主界面</string>
+
+    <string name="gameover_title">跃迁中止</string>
+    <string name="gameover_reason_core">坠入星球核心</string>
+    <string name="gameover_reason_supernova">脉冲红星超新星爆发</string>
+    <string name="gameover_reason_void">迷失于无垠深空</string>
+    <string name="gameover_score_label">本局得分</string>
+    <string name="gameover_best_label">历史最高</string>
+    <string name="gameover_new_best_badge">NEW BEST!</string>
+    <string name="gameover_retry_button">再来一局</string>
+    <string name="gameover_menu_button">返回主界面</string>
+
+    <string name="legend_standard">湛蓝稳星</string>
+    <string name="legend_unstable">脉冲红星</string>
+    <string name="legend_golden">黄金跃星</string>
+</resources>

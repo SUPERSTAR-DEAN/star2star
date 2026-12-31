@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Sling",
+  "description": "One-hand portrait deep-space arcade game with orbital gravity capture, bullet-time aiming, and procedural visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
